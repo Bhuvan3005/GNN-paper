@@ -1,0 +1,4 @@
+Method pair,Top-k Jaccard,Spearman rank corr
+GNNExplainer vs Integrated Gradients,0.3367,0.2371
+GNNExplainer vs Saliency,0.3078,0.2417
+Integrated Gradients vs Saliency,0.3361,0.208

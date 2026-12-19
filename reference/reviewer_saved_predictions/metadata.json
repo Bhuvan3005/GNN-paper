@@ -1,0 +1,9 @@
+{
+  "status": "RETROSPECTIVE_EXTERNAL_ROC_ANALYSIS_NOT_DEPLOYMENT",
+  "method": "ROC interpolation across boundary score ties; exact expected sensitivity, not necessarily attainable by a deterministic threshold",
+  "source_model": "five-seed averaged probabilities; no retraining",
+  "bootstrap": "10000 paired stratified patient resamples; recompute boundary in every replicate",
+  "rng_seed": 20261211,
+  "intervals": "pointwise 95% percentile, not multiplicity-adjusted",
+  "limitation": "external labels define these operating points; NOT Cleveland-only threshold selection. Keep existing source-locked operating-point results as the transport evaluation."
+}

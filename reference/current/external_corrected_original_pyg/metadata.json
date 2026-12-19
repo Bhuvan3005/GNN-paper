@@ -1,0 +1,20 @@
+{
+  "backend": "original_pyg",
+  "python": "3.13.2",
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    5
+  ],
+  "versions": {
+    "numpy": "2.2.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.0"
+  },
+  "preprocessing": "Cleveland train MinMax on continuous then StandardScaler for all baseline columns; same transformations for validation and external",
+  "source_target": "per-seed thresholds from Cleveland validation; external achieved sensitivity may differ",
+  "GCN_selection": "Cleveland validation F1 then AUC then smallest tau",
+  "bootstrap": "conditional paired stratified patient bootstrap on ensemble predictions; pointwise intervals"
+}

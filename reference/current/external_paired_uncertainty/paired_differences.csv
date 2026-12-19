@@ -1,0 +1,127 @@
+cohort,analysis,target,metric,comparator,delta,ci_low,ci_high,pointwise_excludes_zero
+Hungarian,source_target,0.8,sensitivity,Logistic Regression,-0.09523809523809523,-0.17142857142857137,-0.02857142857142847,True
+Hungarian,source_target,0.8,specificity,Logistic Regression,0.021390374331550777,-0.016042780748663166,0.05882352941176472,False
+Hungarian,source_target,0.8,sensitivity,Random Forest,-0.04761904761904756,-0.12380952380952381,0.01904761904761909,False
+Hungarian,source_target,0.8,specificity,Random Forest,0.016042780748663166,-0.0267379679144385,0.05882352941176472,False
+Hungarian,source_target,0.85,sensitivity,Logistic Regression,0.04761904761904756,-0.03809523809523807,0.1333333333333333,False
+Hungarian,source_target,0.85,specificity,Logistic Regression,-0.05882352941176472,-0.11229946524064172,-0.005347593582887722,True
+Hungarian,source_target,0.85,sensitivity,Random Forest,0.04761904761904756,-0.01904761904761909,0.12380952380952381,False
+Hungarian,source_target,0.85,specificity,Random Forest,-0.03743315508021383,-0.09090909090909094,0.016042780748663166,False
+Hungarian,source_target,0.9,sensitivity,Logistic Regression,0.07619047619047614,0.00952380952380949,0.1428571428571429,True
+Hungarian,source_target,0.9,specificity,Logistic Regression,-0.09090909090909083,-0.14973262032085566,-0.03743315508021383,True
+Hungarian,source_target,0.9,sensitivity,Random Forest,0.04761904761904756,-0.009523809523809601,0.11428571428571421,False
+Hungarian,source_target,0.9,specificity,Random Forest,-0.021390374331550777,-0.09090909090909083,0.042780748663101664,False
+Hungarian,decision_curve,0.05,net_benefit,Logistic Regression,-0.002343186733958169,-0.007209805335255948,0.005767844268204758,False
+Hungarian,decision_curve,0.05,net_benefit,Random Forest,-0.0012617159336698047,-0.005948089401586143,0.006669069935111738,False
+Hungarian,decision_curve,0.05,net_benefit,treat_all,0.0,0.0,0.0,False
+Hungarian,decision_curve,0.1,net_benefit,Logistic Regression,-0.00951293759512939,-0.022070015220700123,0.005707762557077611,False
+Hungarian,decision_curve,0.1,net_benefit,Random Forest,-0.010273972602739767,-0.0213089802130898,0.0038051750380517224,False
+Hungarian,decision_curve,0.1,net_benefit,treat_all,0.0003805175038051889,0.0,0.0011415525114155667,False
+Hungarian,decision_curve,0.15,net_benefit,Logistic Regression,0.0018130539887187824,-0.010681909750201488,0.016720386784850882,False
+Hungarian,decision_curve,0.15,net_benefit,Random Forest,0.00725221595487513,-0.009266720386784888,0.025785656728444795,False
+Hungarian,decision_curve,0.15,net_benefit,treat_all,0.032030620467365045,0.017526188557614786,0.04472199838839647,True
+Hungarian,decision_curve,0.2,net_benefit,Logistic Regression,0.015410958904109595,-0.001712328767123239,0.03167808219178081,False
+Hungarian,decision_curve,0.2,net_benefit,Random Forest,0.012842465753424681,-0.006849315068493067,0.031678082191780865,False
+Hungarian,decision_curve,0.2,net_benefit,treat_all,0.07191780821917809,0.0488013698630137,0.09246575342465757,True
+Hungarian,decision_curve,0.25,net_benefit,Logistic Regression,0.03424657534246578,0.01255707762557079,0.05593607305936077,True
+Hungarian,decision_curve,0.25,net_benefit,Random Forest,0.028538812785388168,0.010273972602739767,0.045662100456620974,True
+Hungarian,decision_curve,0.25,net_benefit,treat_all,0.12442922374429227,0.09817351598173518,0.14726027397260277,True
+Hungarian,decision_curve,0.3,net_benefit,Logistic Regression,-2.7755575615628914e-17,-0.03033268101761255,0.02935420743639927,False
+Hungarian,decision_curve,0.3,net_benefit,Random Forest,-0.012720156555772966,-0.041585127201565514,0.015166340508806275,False
+Hungarian,decision_curve,0.3,net_benefit,treat_all,0.1340508806262231,0.09980430528375739,0.16585127201565558,True
+Hungarian,decision_curve,0.35,net_benefit,Logistic Regression,-0.010010537407797643,-0.04373024236037934,0.02239857744994725,False
+Hungarian,decision_curve,0.35,net_benefit,Random Forest,-0.00368809272918863,-0.03714436248682823,0.027924130663856656,False
+Hungarian,decision_curve,0.35,net_benefit,treat_all,0.19125395152792413,0.15489989462592202,0.22498024236037925,True
+Hungarian,decision_curve,0.4,net_benefit,Logistic Regression,0.0,-0.034246575342465724,0.03424657534246575,False
+Hungarian,decision_curve,0.4,net_benefit,Random Forest,0.005707762557077639,-0.030821917808219162,0.04109589041095896,False
+Hungarian,decision_curve,0.4,net_benefit,treat_all,0.26826484018264846,0.23059360730593614,0.30479452054794526,True
+Hungarian,decision_curve,0.45,net_benefit,Logistic Regression,-0.014321295143212953,-0.054490971357409754,0.025217932752179345,False
+Hungarian,decision_curve,0.45,net_benefit,Random Forest,-0.016189290161892855,-0.05292652552926522,0.01899128268991282,False
+Hungarian,decision_curve,0.45,net_benefit,treat_all,0.33530510585305107,0.2948240971357409,0.3742294520547944,True
+Hungarian,decision_curve,0.5,net_benefit,Logistic Regression,-0.0034246575342465613,-0.04452054794520549,0.03767123287671234,False
+Hungarian,decision_curve,0.5,net_benefit,Random Forest,-0.01027397260273974,-0.04452054794520546,0.02054794520547948,False
+Hungarian,decision_curve,0.5,net_benefit,treat_all,0.4417808219178082,0.4006849315068493,0.4828767123287671,True
+Switzerland,source_target,0.8,sensitivity,Logistic Regression,-0.13888888888888884,-0.2407407407407407,-0.04629629629629628,True
+Switzerland,source_target,0.8,specificity,Logistic Regression,0.125,0.0,0.375,False
+Switzerland,source_target,0.8,sensitivity,Random Forest,-0.05555555555555547,-0.15740740740740733,0.04629629629629628,False
+Switzerland,source_target,0.8,specificity,Random Forest,0.0,0.0,0.0,False
+Switzerland,source_target,0.85,sensitivity,Logistic Regression,0.10185185185185186,0.02777777777777779,0.17592592592592593,True
+Switzerland,source_target,0.85,specificity,Logistic Regression,0.125,0.0,0.375,False
+Switzerland,source_target,0.85,sensitivity,Random Forest,0.05555555555555558,-0.02777777777777768,0.13888888888888884,False
+Switzerland,source_target,0.85,specificity,Random Forest,0.125,0.0,0.375,False
+Switzerland,source_target,0.9,sensitivity,Logistic Regression,0.11111111111111105,0.03703703703703709,0.18518518518518523,True
+Switzerland,source_target,0.9,specificity,Logistic Regression,0.125,0.0,0.375,False
+Switzerland,source_target,0.9,sensitivity,Random Forest,0.01851851851851849,-0.04629629629629628,0.08333333333333337,False
+Switzerland,source_target,0.9,specificity,Random Forest,0.25,0.0,0.625,False
+Switzerland,decision_curve,0.05,net_benefit,Logistic Regression,0.008620689655172487,0.0,0.025862068965517238,False
+Switzerland,decision_curve,0.05,net_benefit,Random Forest,0.0,0.0,0.0,False
+Switzerland,decision_curve,0.05,net_benefit,treat_all,0.0,0.0,0.0,False
+Switzerland,decision_curve,0.1,net_benefit,Logistic Regression,0.024904214559387072,-0.0009578544061301653,0.059386973180076685,False
+Switzerland,decision_curve,0.1,net_benefit,Random Forest,0.0,0.0,0.0,False
+Switzerland,decision_curve,0.1,net_benefit,treat_all,0.0,0.0,0.0,False
+Switzerland,decision_curve,0.15,net_benefit,Logistic Regression,-0.0015212981744421317,-0.036004056795131745,0.03296146044624759,False
+Switzerland,decision_curve,0.15,net_benefit,Random Forest,-0.036004056795131856,-0.07200811359026371,-0.008620689655172487,True
+Switzerland,decision_curve,0.15,net_benefit,treat_all,-0.034482758620689724,-0.06896551724137934,-0.008620689655172487,True
+Switzerland,decision_curve,0.2,net_benefit,Logistic Regression,0.004310344827586188,-0.0387931034482758,0.04525862068965525,False
+Switzerland,decision_curve,0.2,net_benefit,Random Forest,-0.0387931034482758,-0.08620689655172409,0.004310344827586188,False
+Switzerland,decision_curve,0.2,net_benefit,treat_all,-0.04525862068965514,-0.09051724137931039,-0.008620689655172264,True
+Switzerland,decision_curve,0.25,net_benefit,Logistic Regression,-0.034482758620689724,-0.09195402298850575,0.02011494252873569,False
+Switzerland,decision_curve,0.25,net_benefit,Random Forest,-0.07758620689655182,-0.1321839080459769,-0.028735632183908066,True
+Switzerland,decision_curve,0.25,net_benefit,treat_all,-0.08908045977011503,-0.14655172413793116,-0.03735632183908044,True
+Switzerland,decision_curve,0.3,net_benefit,Logistic Regression,-0.0788177339901478,-0.15270935960591137,-0.006157635467980205,True
+Switzerland,decision_curve,0.3,net_benefit,Random Forest,-0.12684729064039402,-0.19581280788177335,-0.061576354679802936,True
+Switzerland,decision_curve,0.3,net_benefit,treat_all,-0.15394088669950745,-0.2229064039408868,-0.08866995073891637,True
+Switzerland,decision_curve,0.35,net_benefit,Logistic Regression,-0.16312997347480096,-0.2446949602122016,-0.08488063660477452,True
+Switzerland,decision_curve,0.35,net_benefit,Random Forest,-0.210212201591512,-0.2877984084880637,-0.136604774535809,True
+Switzerland,decision_curve,0.35,net_benefit,treat_all,-0.25265251989389925,-0.3348806366047745,-0.1744031830238727,True
+Switzerland,decision_curve,0.4,net_benefit,Logistic Regression,-0.17816091954022995,-0.26149425287356326,-0.09482758620689669,True
+Switzerland,decision_curve,0.4,net_benefit,Random Forest,-0.22413793103448265,-0.31034482758620685,-0.13793103448275867,True
+Switzerland,decision_curve,0.4,net_benefit,treat_all,-0.29885057471264365,-0.382183908045977,-0.21551724137931028,True
+Switzerland,decision_curve,0.45,net_benefit,Logistic Regression,-0.23432601880877735,-0.3189655172413793,-0.15673981191222564,True
+Switzerland,decision_curve,0.45,net_benefit,Random Forest,-0.2155172413793104,-0.31034482758620685,-0.12068965517241381,True
+Switzerland,decision_curve,0.45,net_benefit,treat_all,-0.3785266457680251,-0.4663009404388715,-0.2907523510971787,True
+Switzerland,decision_curve,0.5,net_benefit,Logistic Regression,-0.22413793103448287,-0.3103448275862069,-0.14655172413793094,True
+Switzerland,decision_curve,0.5,net_benefit,Random Forest,-0.1293103448275862,-0.21551724137931022,-0.051724137931034475,True
+Switzerland,decision_curve,0.5,net_benefit,treat_all,-0.39655172413793105,-0.4827586206896552,-0.3017241379310345,True
+VA Long Beach,source_target,0.8,sensitivity,Logistic Regression,-0.15454545454545454,-0.2272727272727273,-0.09090909090909094,True
+VA Long Beach,source_target,0.8,specificity,Logistic Regression,0.20000000000000007,0.06666666666666665,0.3666666666666666,True
+VA Long Beach,source_target,0.8,sensitivity,Random Forest,-0.11818181818181817,-0.18181818181818177,-0.0636363636363636,True
+VA Long Beach,source_target,0.8,specificity,Random Forest,0.0,-0.19999999999999996,0.19999999999999996,False
+VA Long Beach,source_target,0.85,sensitivity,Logistic Regression,-0.036363636363636376,-0.09090909090909083,0.00909090909090915,False
+VA Long Beach,source_target,0.85,specificity,Logistic Regression,0.10000000000000009,0.0,0.2333333333333334,False
+VA Long Beach,source_target,0.85,sensitivity,Random Forest,-0.045454545454545525,-0.10909090909090913,0.00909090909090915,False
+VA Long Beach,source_target,0.85,specificity,Random Forest,-0.06666666666666665,-0.20000000000000007,0.06666666666666665,False
+VA Long Beach,source_target,0.9,sensitivity,Logistic Regression,-0.027272727272727337,-0.0818181818181819,0.027272727272727226,False
+VA Long Beach,source_target,0.9,specificity,Logistic Regression,0.06666666666666665,-0.06666666666666665,0.20000000000000007,False
+VA Long Beach,source_target,0.9,sensitivity,Random Forest,-0.027272727272727337,-0.0818181818181819,0.027272727272727337,False
+VA Long Beach,source_target,0.9,specificity,Random Forest,-0.03333333333333344,-0.16666666666666674,0.10000000000000009,False
+VA Long Beach,decision_curve,0.05,net_benefit,Logistic Regression,0.0,0.0,0.0,False
+VA Long Beach,decision_curve,0.05,net_benefit,Random Forest,0.0,0.0,0.0,False
+VA Long Beach,decision_curve,0.05,net_benefit,treat_all,0.0,0.0,0.0,False
+VA Long Beach,decision_curve,0.1,net_benefit,Logistic Regression,0.0,0.0,0.0,False
+VA Long Beach,decision_curve,0.1,net_benefit,Random Forest,0.006349206349206327,-0.0023809523809523725,0.021428571428571352,False
+VA Long Beach,decision_curve,0.1,net_benefit,treat_all,0.0,0.0,0.0,False
+VA Long Beach,decision_curve,0.15,net_benefit,Logistic Regression,0.0012605042016806678,0.0,0.0037815126050420034,False
+VA Long Beach,decision_curve,0.15,net_benefit,Random Forest,0.0071428571428571175,-0.0025210084033613356,0.023949579831932688,False
+VA Long Beach,decision_curve,0.15,net_benefit,treat_all,0.0012605042016806678,0.0,0.0037815126050420034,False
+VA Long Beach,decision_curve,0.2,net_benefit,Logistic Regression,-0.010714285714285676,-0.04107142857142854,0.016071428571428625,False
+VA Long Beach,decision_curve,0.2,net_benefit,Random Forest,-0.005357142857142838,-0.03749999999999998,0.025000000000000133,False
+VA Long Beach,decision_curve,0.2,net_benefit,treat_all,-0.017857142857142794,-0.046428571428571375,0.0035714285714285587,False
+VA Long Beach,decision_curve,0.25,net_benefit,Logistic Regression,-0.04285714285714293,-0.08571428571428574,-0.0023809523809524835,True
+VA Long Beach,decision_curve,0.25,net_benefit,Random Forest,-0.03571428571428581,-0.080952380952381,0.0071428571428571175,False
+VA Long Beach,decision_curve,0.25,net_benefit,treat_all,-0.0452380952380953,-0.08809523809523812,-0.00952380952380949,True
+VA Long Beach,decision_curve,0.3,net_benefit,Logistic Regression,-0.05204081632653068,-0.09897959183673466,-0.0071428571428571175,True
+VA Long Beach,decision_curve,0.3,net_benefit,Random Forest,-0.055102040816326525,-0.10306122448979593,-0.009183673469387865,True
+VA Long Beach,decision_curve,0.3,net_benefit,treat_all,-0.05714285714285716,-0.10408163265306125,-0.013265306122449028,True
+VA Long Beach,decision_curve,0.35,net_benefit,Logistic Regression,-0.07362637362637381,-0.1313186813186813,-0.017032967032967083,True
+VA Long Beach,decision_curve,0.35,net_benefit,Random Forest,-0.06978021978021998,-0.12747252747252757,-0.012637362637362703,True
+VA Long Beach,decision_curve,0.35,net_benefit,treat_all,-0.07582417582417589,-0.13076923076923075,-0.02252747252747256,True
+VA Long Beach,decision_curve,0.4,net_benefit,Logistic Regression,-0.09523809523809523,-0.15476190476190477,-0.03809523809523807,True
+VA Long Beach,decision_curve,0.4,net_benefit,Random Forest,-0.09047619047619049,-0.15238095238095245,-0.028571428571428692,True
+VA Long Beach,decision_curve,0.4,net_benefit,treat_all,-0.1071428571428571,-0.17380952380952375,-0.042857142857142816,True
+VA Long Beach,decision_curve,0.45,net_benefit,Logistic Regression,-0.10584415584415585,-0.1720779220779221,-0.04155844155844157,True
+VA Long Beach,decision_curve,0.45,net_benefit,Random Forest,-0.114935064935065,-0.18181818181818188,-0.050000000000000044,True
+VA Long Beach,decision_curve,0.45,net_benefit,treat_all,-0.11233766233766229,-0.18571428571428572,-0.042857142857142816,True
+VA Long Beach,decision_curve,0.5,net_benefit,Logistic Regression,-0.1071428571428572,-0.1785714285714286,-0.0357142857142857,True
+VA Long Beach,decision_curve,0.5,net_benefit,Random Forest,-0.1357142857142859,-0.20714285714285718,-0.06428571428571428,True
+VA Long Beach,decision_curve,0.5,net_benefit,treat_all,-0.1071428571428572,-0.18571428571428572,-0.02857142857142858,True

@@ -1,0 +1,16 @@
+# Install in a fresh venv (Python 3.11–3.13; 3.13.2 was reported in the corrected run).
+# Use the CPU PyTorch installation command appropriate to your machine first if needed.
+# Ranges allow installation; exact reported versions are in reference/current/*/metadata.json.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+statsmodels>=0.14,<1
+networkx>=3.3,<4
+torch>=2.5,<3
+torch-geometric>=2.6,<3
+captum>=0.7,<1
+xgboost>=2.1,<4
+lightgbm>=4.3,<5
+matplotlib>=3.8,<4
+seaborn>=0.13,<1

@@ -1,0 +1,19 @@
+{
+  "current_cells": {
+    "MATCH": 5828
+  },
+  "paper_cells": {
+    "MATCH": 252
+  },
+  "headlines": {
+    "MATCH": 20
+  },
+  "integrity": {
+    "PASS": 11
+  },
+  "historical_snapshot_cells": {
+    "MATCH": 1143,
+    "DIFF": 120,
+    "MISSING_COLUMN": 27
+  }
+}

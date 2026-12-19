@@ -1,0 +1,44 @@
+# Run output (never commit patient predictions, checkpoints, logs or generated plots)
+/runs/
+/results/
+/figures/
+/outputs/
+/reports/
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.pkl
+*.joblib
+*.log
+/synthetic_*.csv
+# Input copies supplied in the download; confirm redistribution rights before tracking
+/Heart_disease_cleveland_new.csv
+/data_external/
+# Local setup / push notes, environments and secrets
+/LOCAL_RUN.md
+/PUSH_INSTRUCTIONS.md
+/.venv/
+/venv/
+/env/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz

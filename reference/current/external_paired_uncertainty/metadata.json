@@ -1,0 +1,9 @@
+{
+  "replicates": 10000,
+  "random_seed": 20261207,
+  "method": "paired stratified patient percentile bootstrap; prevalence fixed; conditional on five fitted models",
+  "operating_rule": "majority of five source-selected binary decisions",
+  "decision_curve_rule": "mean five probabilities",
+  "intervals": "pointwise 95%, no multiplicity adjustment",
+  "limitations": "does not propagate training or source threshold uncertainty; seed spread not individual confidence interval"
+}

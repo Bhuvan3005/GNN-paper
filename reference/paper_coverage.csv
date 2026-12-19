@@ -1,0 +1,67 @@
+item,stage,generated evidence,coverage
+Main 1,nested,summary.csv and pooled_metrics.csv,Printed cells compared directly
+Main 2,nested,corrected_tests.csv,Printed cells compared directly
+Main 3,patient,table_patient_vs_feature.csv and table_patient_vs_feature_stats.csv,Historical rerun; exact prior predictions unavailable; original k sweep exploratory
+Main 4,new_inductive,new_inductive_benchmark/summary.csv and latency_summary.csv,New frozen-reference mean-neighborhood comparator; exact historical comparator and matched timing code unavailable
+Main 5,ablation,table_ablation.csv,Historical rerun; compare earlier snapshot not exact revised table
+Main 6,reviewer_diagnostics,new_reviewer_diagnostics/recoding_fold_metrics.csv and recoding_maps.csv,Fresh permutation draws; original maps unavailable
+Main 7,reviewer_diagnostics,new_reviewer_diagnostics/topology_corrected_tests.csv,Fresh corrected inference; historical results not guaranteed
+Main 8,explanation,table_xai_metrics.csv and table_xai_agreement.csv,Printed cells compared directly
+Main 9,external,ensemble_calibration.csv and paired_auc.csv,Printed cells compared directly; Holm recalculated separately in report
+S1,dataset,Heart_disease_cleveland_new.csv and pipeline.py,Definitions and dataset schema
+S2,graphstats,table_graph_statistics.csv,Historical rerun
+S3,mst_fixed,table_mst_tau_comparison.csv and table_mst_tau_stats.csv,Historical rerun and fresh corrected tests
+S4,dataset,table_feature_descriptives.csv,Historical descriptive statistics; target correlations also recomputed by audit MST helper
+S5,graphstats,table_hyperparameters.csv,Historical settings only
+S6,sensitivity,table_threshold_sensitivity.csv,Historical exploratory sweep
+S7,rank,table_representation_rank.csv,Historical rerun
+S8,reviewer_diagnostics,new_reviewer_diagnostics/operator_summary.csv and operator_secondary_prediction_tests.csv,Fresh comparison with corrected and secondary tests; original scores unavailable
+S9,knn,table_knn_topology.csv and table_knn_stats.csv,Historical rerun and fresh corrected tests
+S10,mixed,table_mixed_association.csv and table_mixed_association_stats.csv,Historical rerun and fresh corrected tests
+S11,unavailable,No exact generating script,Independent missing-data reimplementation unavailable
+S12,unavailable,No exact generating script,Historical loss-convention experiment unavailable
+S13,identity_sweep,table_node_identity_sweep.csv,Historical rerun
+S14,identity_sweep,table_node_identity_gap_sweep.csv,Historical rerun; exact dependence-adjusted raw contrasts not available
+S15,external_fixed,table_external_cohorts.csv and table_external_reference.csv,Historical cohort/reference model
+S16,patient_external,table_patient_external.csv and table_patient_vs_feature_external.csv,Historical rerun; corrected external baseline scaling can change results
+S20,mst,MST_fold_audit.csv and MST_ordered_edge_audit.csv,Reconstructed from exact split membership
+S21,reviewer_diagnostics,new_reviewer_diagnostics/matched_mst_metrics.csv and topology_predictions.csv,Fresh matched training; exact historical predictions unavailable
+S28,reviewer_diagnostics,new_reviewer_diagnostics/*_corrected_tests.csv,Fresh corrected historical comparisons
+S29,mst_transport,table_mst_transport.csv,Historical rerun
+S30,mst_trend,table_mst_trend.csv,Historical rerun
+S31,mst_trend,table_mst_selectivity.csv,Historical rerun
+S32,mst_external_activation,table_mst_activation_ext.csv,Historical rerun
+S35,reviewer_diagnostics,new_reviewer_diagnostics/recoding_corrected_tests.csv,New permutation draws; not exact historical values
+S37,mst,MST_threshold_sweep.csv,Reconstructed graph connectivity at all reported thresholds
+S38,mst_external_activation,table_mst_activation_ext.csv,Historical related graph activation; exact original S38 generating records unavailable
+S39,new_inductive,new_inductive_benchmark/patient_timings.csv,New matched CPU timing; not exact historical comparator or timing script
+S41,ablation,table_ablation_delta.csv,Historical rerun
+S42,main_fixed,table_pooled_oof.csv and oof_predictions.npz,Related historical run; original pooling audit script unavailable
+S43,nested,metadata.json and pipeline.py,Protocol plus recorded environment
+S44,nested,summary.csv,All numeric summary cells compared with saved reference
+S45,nested,candidate_validation.csv,All candidate cells compared
+S46,nested,fold_metrics.csv,All fold metrics compared
+S47,nested,corrected_tests.csv,All corrected tests compared
+S48,nested,pooled_metrics.csv and mcnemar_secondary.csv,All pooled and secondary comparisons
+S49,mst,MST_fold_audit.csv,All reconstructed fold audit cells compared
+S50,external,checks.csv and summary.csv,All diagnostic scaling checks and metrics compared
+S51,external,source_thresholds.csv,All thresholds compared
+S52,external,summary.csv and ensemble_calibration.csv,All per-seed and ensemble cells compared
+S53,external,paired_auc.csv,All paired AUC cells compared
+S54,uncertainty,operating_points.csv,All operating-point cells compared
+S55,uncertainty,paired_differences.csv,All paired differences compared
+S56,uncertainty,decision_curve_intervals.csv,All decision curve cells compared
+S57,uncertainty,paired_differences.csv and seed_spread.csv,All paired net benefit and seed spread cells compared
+S58,explanation,metadata.json and candidate_validation.csv,Protocol and candidate numeric cells; reference values in metadata
+S59,reviewer_diagnostics,new_reviewer_diagnostics/operator_summary.csv,Fresh operator diagnostics not exact historical replication
+S60,reviewer_diagnostics,new_reviewer_diagnostics/topology_corrected_tests.csv,Fresh corrected topology tests
+S61,explanation and reviewer_diagnostics,table_xai_metrics.csv and table_xai_agreement.csv plus fresh recoding,Current XAI compared; historical recoding not exact
+S62,new_inductive,new_inductive_benchmark/latency_summary.csv,New matched benchmark; historical matched timing script and comparator unavailable
+S63,all,environment.json and stage_status.json,New environment and provenance
+Main Fig 1-3,documentation,protocol and MST audit,Conceptual pipeline and architecture; no exact typeset figure regeneration
+Main Fig 4,nested,report/figures/main_fig4_roc_pr.png,Recomputed from predictions
+Main Fig 5,uncertainty,report/figures/main_fig5_operating_points.png,Recomputed from predictions
+Main Fig 6,external,report/figures/main_fig6_external.png,Recomputed from predictions
+Fig S1 and S5,graphstats and mst,graph statistics and topology audit,Historical graph diagnostic; no exact original figure regeneration
+Fig S11,uncertainty,report/figures/supp_figS11_decision_curves.png,Recomputed from predictions
+Fig S12,explanation,report/figures/supp_figS12_deletion_insertion.png,Recomputed explanation curve

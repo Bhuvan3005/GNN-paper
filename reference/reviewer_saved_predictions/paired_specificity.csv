@@ -1,0 +1,19 @@
+cohort,target,comparator,delta_specificity,ci_low,ci_high,pointwise_excludes_zero
+Hungarian,0.8,Logistic Regression,-0.0267379679144385,-0.12834224598930477,0.09104278074866118,False
+Hungarian,0.8,Random Forest,-0.053475935828877,-0.10160427807486627,0.06417112299465244,False
+Hungarian,0.85,Logistic Regression,0.021390374331550777,-0.106951871657754,0.1871657754010695,False
+Hungarian,0.85,Random Forest,0.022727272727272707,-0.09090909090909094,0.106951871657754,False
+Hungarian,0.9,Logistic Regression,0.09625668449197855,-0.12834224598930488,0.2139037433155081,False
+Hungarian,0.9,Random Forest,0.021390374331550666,-0.20320855614973266,0.14973262032085566,False
+Switzerland,0.8,Logistic Regression,0.125,0.0,0.5,False
+Switzerland,0.8,Random Forest,0.0,0.0,0.0,False
+Switzerland,0.85,Logistic Regression,0.25,0.0,0.5,False
+Switzerland,0.85,Random Forest,0.0,0.0,0.125,False
+Switzerland,0.9,Logistic Regression,0.25,-0.125,0.625,False
+Switzerland,0.9,Random Forest,0.125,-0.25,0.5,False
+VA Long Beach,0.8,Logistic Regression,-0.1333333333333333,-0.30000000000000004,0.06666666666666665,False
+VA Long Beach,0.8,Random Forest,-0.09999999999999998,-0.2666666666666667,0.09999999999999998,False
+VA Long Beach,0.85,Logistic Regression,-0.1333333333333333,-0.30000000000000004,0.13333333333333341,False
+VA Long Beach,0.85,Random Forest,-0.16666666666666663,-0.33333333333333337,0.033333333333333326,False
+VA Long Beach,0.9,Logistic Regression,-0.06666666666666676,-0.30000000000000004,0.16666666666666663,False
+VA Long Beach,0.9,Random Forest,-0.2666666666666667,-0.43333333333333335,0.0,False

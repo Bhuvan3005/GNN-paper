@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "tau": 0.15,
+  "threshold": 0.33999999999999986,
+  "reference": {
+    "age": 0.4883720930232559,
+    "sex": 1.0,
+    "cp": 3.0,
+    "trestbps": 0.36734693877551017,
+    "chol": 0.27168949771689493,
+    "fbs": 0.0,
+    "restecg": 2.0,
+    "thalach": 0.6612903225806452,
+    "exang": 0.0,
+    "oldpeak": 0.12903225806451613,
+    "slope": 0.0,
+    "ca": 0.0,
+    "thal": 1.0
+  },
+  "category_levels": {
+    "sex": [
+      0.0,
+      1.0
+    ],
+    "cp": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "fbs": [
+      0.0,
+      1.0
+    ],
+    "restecg": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "slope": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "ca": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "thal": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "exang": [
+      0.0,
+      1.0
+    ]
+  },
+  "perturbation": "Gaussian SD 0.01 continuous plus one valid category substitution; five trials",
+  "ig": "64-step whole-graph interpolation; intermediate categorical values may be fractional",
+  "fidelity": "absolute probability change",
+  "evaluation": "all held-out patients"
+}

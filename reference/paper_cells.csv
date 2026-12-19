@@ -1,0 +1,253 @@
+table,file,selector,column,expected,decimals
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",Accuracy_mean,0.8087,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",Accuracy_std,0.0743,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",Recall_mean,0.8125,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",Recall_std,0.0946,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",F1_mean,0.7968,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",F1_std,0.0718,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",ROC-AUC_mean,0.9042,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",ROC-AUC_std,0.0422,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",MCC_mean,0.6259,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",MCC_std,0.1383,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",Specificity_mean,0.8054,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Nested RDT-GCN""}",Specificity_std,0.1323,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",Accuracy_mean,0.8184,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",Accuracy_std,0.0524,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",Recall_mean,0.8444,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",Recall_std,0.0842,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",F1_mean,0.81,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",F1_std,0.0537,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",ROC-AUC_mean,0.9025,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",ROC-AUC_std,0.0385,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",MCC_mean,0.6457,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",MCC_std,0.1003,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",Specificity_mean,0.7971,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Logistic Regression""}",Specificity_std,0.094,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",Accuracy_mean,0.7921,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",Accuracy_std,0.0558,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",Recall_mean,0.8393,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",Recall_std,0.0844,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",F1_mean,0.7893,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",F1_std,0.0432,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",ROC-AUC_mean,0.9044,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",ROC-AUC_std,0.0336,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",MCC_mean,0.6035,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",MCC_std,0.0933,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",Specificity_mean,0.7524,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Random Forest""}",Specificity_std,0.1421,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",Accuracy_mean,0.7823,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",Accuracy_std,0.0496,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",Recall_mean,0.8026,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",Recall_std,0.0758,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",F1_mean,0.7716,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",F1_std,0.0502,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",ROC-AUC_mean,0.8725,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",ROC-AUC_std,0.039,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",MCC_mean,0.5708,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",MCC_std,0.0945,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",Specificity_mean,0.7648,4
+1(a),nested_pyg/summary.csv,"{""model"": ""Gradient Boosting""}",Specificity_std,0.0921,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",Accuracy_mean,0.7822,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",Accuracy_std,0.048,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",Recall_mean,0.8227,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",Recall_std,0.0643,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",F1_mean,0.7764,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",F1_std,0.045,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",ROC-AUC_mean,0.868,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",ROC-AUC_std,0.032,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",MCC_mean,0.5728,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",MCC_std,0.0914,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",Specificity_mean,0.7482,4
+1(a),nested_pyg/summary.csv,"{""model"": ""MLP""}",Specificity_std,0.0849,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",Accuracy_mean,0.7789,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",Accuracy_std,0.0402,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",Recall_mean,0.844,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",Recall_std,0.0866,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",F1_mean,0.7777,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",F1_std,0.0359,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",ROC-AUC_mean,0.8893,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",ROC-AUC_std,0.0363,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",MCC_mean,0.577,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",MCC_std,0.0679,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",Specificity_mean,0.724,4
+1(a),nested_pyg/summary.csv,"{""model"": ""XGBoost""}",Specificity_std,0.1074,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",Accuracy_mean,0.7922,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",Accuracy_std,0.0456,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",Recall_mean,0.7914,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",Recall_std,0.0633,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",F1_mean,0.7772,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",F1_std,0.0493,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",ROC-AUC_mean,0.8817,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",ROC-AUC_std,0.0355,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",MCC_mean,0.5844,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",MCC_std,0.0919,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",Specificity_mean,0.7929,4
+1(a),nested_pyg/summary.csv,"{""model"": ""LightGBM""}",Specificity_std,0.0527,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Gradient Boosting"", ""seed"": 42}",Accuracy,0.7921,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Gradient Boosting"", ""seed"": 42}",Recall,0.8201,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Gradient Boosting"", ""seed"": 42}",F1,0.7835,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Gradient Boosting"", ""seed"": 42}",ROC-AUC,0.8765,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Gradient Boosting"", ""seed"": 42}",MCC,0.5864,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Gradient Boosting"", ""seed"": 42}",Specificity,0.7683,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""LightGBM"", ""seed"": 42}",Accuracy,0.8185,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""LightGBM"", ""seed"": 42}",Recall,0.8273,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""LightGBM"", ""seed"": 42}",F1,0.807,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""LightGBM"", ""seed"": 42}",ROC-AUC,0.8869,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""LightGBM"", ""seed"": 42}",MCC,0.6366,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""LightGBM"", ""seed"": 42}",Specificity,0.811,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Logistic Regression"", ""seed"": 42}",Accuracy,0.8152,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Logistic Regression"", ""seed"": 42}",Recall,0.8417,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Logistic Regression"", ""seed"": 42}",F1,0.8069,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Logistic Regression"", ""seed"": 42}",ROC-AUC,0.9062,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Logistic Regression"", ""seed"": 42}",MCC,0.6322,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Logistic Regression"", ""seed"": 42}",Specificity,0.7927,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""MLP"", ""seed"": 42}",Accuracy,0.7921,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""MLP"", ""seed"": 42}",Recall,0.8273,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""MLP"", ""seed"": 42}",F1,0.785,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""MLP"", ""seed"": 42}",ROC-AUC,0.8639,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""MLP"", ""seed"": 42}",MCC,0.5876,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""MLP"", ""seed"": 42}",Specificity,0.7622,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Nested RDT-GCN"", ""seed"": 42}",Accuracy,0.8053,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Nested RDT-GCN"", ""seed"": 42}",Recall,0.7986,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Nested RDT-GCN"", ""seed"": 42}",F1,0.79,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Nested RDT-GCN"", ""seed"": 42}",ROC-AUC,0.9021,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Nested RDT-GCN"", ""seed"": 42}",MCC,0.6087,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Nested RDT-GCN"", ""seed"": 42}",Specificity,0.811,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Random Forest"", ""seed"": 42}",Accuracy,0.8152,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Random Forest"", ""seed"": 42}",Recall,0.8273,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Random Forest"", ""seed"": 42}",F1,0.8042,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Random Forest"", ""seed"": 42}",ROC-AUC,0.907,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Random Forest"", ""seed"": 42}",MCC,0.6303,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""Random Forest"", ""seed"": 42}",Specificity,0.8049,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""XGBoost"", ""seed"": 42}",Accuracy,0.7987,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""XGBoost"", ""seed"": 42}",Recall,0.8489,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""XGBoost"", ""seed"": 42}",F1,0.7946,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""XGBoost"", ""seed"": 42}",ROC-AUC,0.8946,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""XGBoost"", ""seed"": 42}",MCC,0.6035,4
+1(b),nested_pyg/pooled_metrics.csv,"{""model"": ""XGBoost"", ""seed"": 42}",Specificity,0.7561,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Logistic Regression"", ""metric"": ""F1""}",mean_diff,-0.0132,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Logistic Regression"", ""metric"": ""F1""}",corrected_se,0.0248,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Logistic Regression"", ""metric"": ""F1""}",t,-0.53,3
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Logistic Regression"", ""metric"": ""F1""}",df,14.0,0
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Logistic Regression"", ""metric"": ""F1""}",p,0.6041,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Logistic Regression"", ""metric"": ""F1""}",holm_p_all_42,1.0,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Random Forest"", ""metric"": ""F1""}",mean_diff,0.0076,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Random Forest"", ""metric"": ""F1""}",corrected_se,0.0296,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Random Forest"", ""metric"": ""F1""}",t,0.256,3
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Random Forest"", ""metric"": ""F1""}",df,14.0,0
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Random Forest"", ""metric"": ""F1""}",p,0.8014,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Random Forest"", ""metric"": ""F1""}",holm_p_all_42,1.0,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Gradient Boosting"", ""metric"": ""F1""}",mean_diff,0.0252,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Gradient Boosting"", ""metric"": ""F1""}",corrected_se,0.0305,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Gradient Boosting"", ""metric"": ""F1""}",t,0.827,3
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Gradient Boosting"", ""metric"": ""F1""}",df,14.0,0
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Gradient Boosting"", ""metric"": ""F1""}",p,0.4222,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""Gradient Boosting"", ""metric"": ""F1""}",holm_p_all_42,1.0,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""MLP"", ""metric"": ""F1""}",mean_diff,0.0204,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""MLP"", ""metric"": ""F1""}",corrected_se,0.0326,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""MLP"", ""metric"": ""F1""}",t,0.627,3
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""MLP"", ""metric"": ""F1""}",df,14.0,0
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""MLP"", ""metric"": ""F1""}",p,0.541,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""MLP"", ""metric"": ""F1""}",holm_p_all_42,1.0,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""XGBoost"", ""metric"": ""F1""}",mean_diff,0.0192,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""XGBoost"", ""metric"": ""F1""}",corrected_se,0.0323,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""XGBoost"", ""metric"": ""F1""}",t,0.594,3
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""XGBoost"", ""metric"": ""F1""}",df,14.0,0
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""XGBoost"", ""metric"": ""F1""}",p,0.562,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""XGBoost"", ""metric"": ""F1""}",holm_p_all_42,1.0,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""LightGBM"", ""metric"": ""F1""}",mean_diff,0.0197,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""LightGBM"", ""metric"": ""F1""}",corrected_se,0.0356,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""LightGBM"", ""metric"": ""F1""}",t,0.552,3
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""LightGBM"", ""metric"": ""F1""}",df,14.0,0
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""LightGBM"", ""metric"": ""F1""}",p,0.5895,4
+2,nested_pyg/corrected_tests.csv,"{""comparator"": ""LightGBM"", ""metric"": ""F1""}",holm_p_all_42,1.0,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Fidelity+""}",GNNExplainer,0.2925,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Fidelity+""}",Integrated Gradients,0.3127,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Fidelity+""}",Saliency,0.2509,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Fidelity-""}",GNNExplainer,0.8341,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Fidelity-""}",Integrated Gradients,0.9796,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Fidelity-""}",Saliency,0.8394,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Sparsity""}",GNNExplainer,0.5084,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Sparsity""}",Integrated Gradients,0.704,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Sparsity""}",Saliency,0.3495,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Stability""}",GNNExplainer,0.9803,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Stability""}",Integrated Gradients,0.9612,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Stability""}",Saliency,0.9951,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Sensitivity(\u2193)""}",GNNExplainer,0.0197,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Sensitivity(\u2193)""}",Integrated Gradients,0.0388,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Sensitivity(\u2193)""}",Saliency,0.0049,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Deletion-AUC(\u2193)""}",GNNExplainer,0.2856,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Deletion-AUC(\u2193)""}",Integrated Gradients,0.338,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Deletion-AUC(\u2193)""}",Saliency,0.3148,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Insertion-AUC""}",GNNExplainer,0.5932,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Insertion-AUC""}",Integrated Gradients,0.5215,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Insertion-AUC""}",Saliency,0.5551,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Data-associated feature overlap""}",GNNExplainer,0.487,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Data-associated feature overlap""}",Integrated Gradients,0.513,4
+8(a),xai_corrected/table_xai_metrics.csv,"{""Metric"": ""Data-associated feature overlap""}",Saliency,0.7435,4
+8(b),xai_corrected/table_xai_agreement.csv,"{""Method pair"": ""GNNExplainer vs Integrated Gradients""}",Top-k Jaccard,0.3367,4
+8(b),xai_corrected/table_xai_agreement.csv,"{""Method pair"": ""GNNExplainer vs Integrated Gradients""}",Spearman rank corr,0.2371,4
+8(b),xai_corrected/table_xai_agreement.csv,"{""Method pair"": ""GNNExplainer vs Saliency""}",Top-k Jaccard,0.3078,4
+8(b),xai_corrected/table_xai_agreement.csv,"{""Method pair"": ""GNNExplainer vs Saliency""}",Spearman rank corr,0.2417,4
+8(b),xai_corrected/table_xai_agreement.csv,"{""Method pair"": ""Integrated Gradients vs Saliency""}",Top-k Jaccard,0.3361,4
+8(b),xai_corrected/table_xai_agreement.csv,"{""Method pair"": ""Integrated Gradients vs Saliency""}",Spearman rank corr,0.208,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""GCN (Ours)""}",n,292.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""GCN (Ours)""}",AUC,0.8742,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""GCN (Ours)""}",Brier,0.1426,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""GCN (Ours)""}",ECE,0.1061,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Logistic Regression""}",n,292.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Logistic Regression""}",AUC,0.8783,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Logistic Regression""}",Brier,0.1342,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Logistic Regression""}",ECE,0.0666,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Random Forest""}",n,292.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Random Forest""}",AUC,0.8821,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Random Forest""}",Brier,0.1325,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Hungarian"", ""model"": ""Random Forest""}",ECE,0.055,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""GCN (Ours)""}",n,116.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""GCN (Ours)""}",AUC,0.7454,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""GCN (Ours)""}",Brier,0.2818,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""GCN (Ours)""}",ECE,0.4475,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Logistic Regression""}",n,116.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Logistic Regression""}",AUC,0.7164,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Logistic Regression""}",Brier,0.1598,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Logistic Regression""}",ECE,0.2378,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Random Forest""}",n,116.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Random Forest""}",AUC,0.7633,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Random Forest""}",Brier,0.1853,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""Switzerland"", ""model"": ""Random Forest""}",ECE,0.3259,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""GCN (Ours)""}",n,140.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""GCN (Ours)""}",AUC,0.7148,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""GCN (Ours)""}",Brier,0.2011,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""GCN (Ours)""}",ECE,0.1984,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Logistic Regression""}",n,140.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Logistic Regression""}",AUC,0.723,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Logistic Regression""}",Brier,0.1545,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Logistic Regression""}",ECE,0.0765,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Random Forest""}",n,140.0,0
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Random Forest""}",AUC,0.7286,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Random Forest""}",Brier,0.1602,4
+9(a),external_corrected_original_pyg/ensemble_calibration.csv,"{""cohort"": ""VA Long Beach"", ""model"": ""Random Forest""}",ECE,0.118,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Logistic Regression""}",delta,-0.0041,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Logistic Regression""}",bootstrap_low,-0.0261,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Logistic Regression""}",bootstrap_high,0.0186,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Logistic Regression""}",delong_p,0.7206,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Random Forest""}",delta,-0.0079,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Random Forest""}",bootstrap_low,-0.0328,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Random Forest""}",bootstrap_high,0.0174,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Hungarian"", ""comparator"": ""Random Forest""}",delong_p,0.531,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Logistic Regression""}",delta,0.0289,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Logistic Regression""}",bootstrap_low,-0.0926,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Logistic Regression""}",bootstrap_high,0.1505,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Logistic Regression""}",delong_p,0.6548,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Random Forest""}",delta,-0.0179,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Random Forest""}",bootstrap_low,-0.0694,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Random Forest""}",bootstrap_high,0.0324,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""Switzerland"", ""comparator"": ""Random Forest""}",delong_p,0.4939,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Logistic Regression""}",delta,-0.0082,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Logistic Regression""}",bootstrap_low,-0.067,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Logistic Regression""}",bootstrap_high,0.0564,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Logistic Regression""}",delong_p,0.7923,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Random Forest""}",delta,-0.0138,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Random Forest""}",bootstrap_low,-0.0809,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Random Forest""}",bootstrap_high,0.0609,4
+9(b),external_corrected_original_pyg/paired_auc.csv,"{""cohort"": ""VA Long Beach"", ""comparator"": ""Random Forest""}",delong_p,0.7028,4
